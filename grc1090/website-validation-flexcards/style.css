@@ -329,7 +329,7 @@ main {
 	padding: 1rem 1rem 4rem;
 }
 
-p.slogan {
+.slogan {
 	font-size: 4rem;
 	font-family: var(--header-font);
 	font-weight: 500;
@@ -361,6 +361,7 @@ main.about {
 main.about article {
 	text-align: right;
 }
+
 main.about article h2 {
 	margin: 0;
 	color: var(--accent);
