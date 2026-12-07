@@ -221,6 +221,7 @@ header {
 
 h1 a {
 	display: inline-block;
+	width: 4rem;
 }
 
 div.logo h2 {
