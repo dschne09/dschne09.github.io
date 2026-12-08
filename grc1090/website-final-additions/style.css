@@ -229,6 +229,7 @@ div.logo h2 {
 	padding-left: 1rem;
 }
 
+div.logo h2 a,
 div.logo h2 a:visited {
 	color: var(--accent);
 }
