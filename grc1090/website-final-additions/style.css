@@ -139,7 +139,7 @@ h2,
 h3,
 h4 {
 	font-family: var(--header-font);
-	font-weight: bold;
+	font-weight: normal;
 }
 
 h2 {
